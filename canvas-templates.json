@@ -1,0 +1,18 @@
+{
+  "doc/create": {
+    "query": "version_code=20800&language=zh&device_platform=web&doubao_device_platform=web&aid=497858&real_aid=497858&pkg_type=release_version&device_id=7688063535482291762&pc_version=3.45.6&doubao_pc_version=3.45.6&web_id=7699808916520257051&tea_uuid=7699808916520257051&region=CN&sys_region=CN&samantha_web=1&web_platform=browser&use-olympus-account=1&web_tab_id=869c7864-91a5-4183-8f75-c218306c00f0",
+    "body": "{\"req\":{\"conversation_id\":\"0\",\"title\":\"新画布\",\"initial_assets\":[],\"create_new_conversation\":true,\"conversation_init_ext\":\"{\\\"agent_task_param\\\":\\\"{\\\\\\\"runtime_type\\\\\\\":1}\\\",\\\"mode_id\\\":\\\"3\\\",\\\"model_item_key\\\":\\\"9\\\",\\\"reasoning_effort\\\":\\\"5\\\"}\"}}"
+  },
+  "doc/get": {
+    "query": "version_code=20800&language=zh&device_platform=web&doubao_device_platform=web&aid=497858&real_aid=497858&pkg_type=release_version&device_id=7688063535482291762&pc_version=3.45.6&doubao_pc_version=3.45.6&web_id=7699808916520257051&tea_uuid=7699808916520257051&region=CN&sys_region=CN&samantha_web=1&web_platform=browser&use-olympus-account=1&web_tab_id=869c7864-91a5-4183-8f75-c218306c00f0",
+    "body": "{\"req\":{\"conversation_id\":\"38450666741227010\",\"canvas_workspace_id\":\"cws_60306093994334466\",\"need_idgen_session\":false,\"item_ids\":[]}}"
+  },
+  "doc/actions": {
+    "query": "version_code=20800&language=zh&device_platform=web&doubao_device_platform=web&aid=497858&real_aid=497858&pkg_type=release_version&device_id=7688063535482291762&pc_version=3.45.6&doubao_pc_version=3.45.6&web_id=7699808916520257051&tea_uuid=7699808916520257051&region=CN&sys_region=CN&samantha_web=1&web_platform=browser&use-olympus-account=1&web_tab_id=869c7864-91a5-4183-8f75-c218306c00f0",
+    "body": "{\"req\":{\"canvas_workspace_id\":\"\",\"workspace_version\":\"0\",\"actions\":[{\"type\":101,\"base_version\":\"0\",\"target_item\":{\"id\":\"\",\"type\":102,\"title\":\"视频\",\"frame_id\":\"\",\"transform\":{\"x\":-527.2835820895523,\"y\":2074.623134328358,\"width\":2048,\"height\":2048,\"rotation\":0,\"z_index\":1,\"flip_horizontal\":false,\"flip_vertical\":false},\"status\":1,\"version\":1,\"created_by\":2,\"ext\":{},\"asset\":{\"asset_key\":\"\",\"asset_short_url\":\"\",\"type\":2,\"ext\":{},\"status\":0,\"video_info\":{}}}}]}}"
+  },
+  "tool/exec": {
+    "query": "version_code=20800&language=zh&device_platform=web&doubao_device_platform=web&aid=497858&real_aid=497858&pkg_type=release_version&device_id=7688063535482291762&pc_version=3.45.6&doubao_pc_version=3.45.6&web_id=7699808916520257051&tea_uuid=7699808916520257051&region=CN&sys_region=CN&samantha_web=1&web_platform=browser&use-olympus-account=1&web_tab_id=869c7864-91a5-4183-8f75-c218306c00f0",
+    "body": ""
+  }
+}

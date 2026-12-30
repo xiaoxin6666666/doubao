@@ -1,0 +1,12 @@
+{
+  "name": "doubao-canvas-desk",
+  "version": "3.8.7",
+  "private": true,
+  "description": "多豆包账户隔离浏览器与无限画布编排器",
+  "main": "bootstrap.js",
+  "author": "画布间",
+  "dependencies": {
+    "aws4": "^1.13.2",
+    "qrcode": "^1.5.4"
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "client_meta": {
+    "conversation_id": "38418418979280401",
+    "bot_id": "7339470689562525703",
+    "last_section_id": "38418418979280657",
+    "last_message_index": 18,
+    "local_permissions": [
+      {
+        "permission_name": "ACCESS_COARSE_LOCATION",
+        "status": 3
+      },
+      {
+        "permission_name": "ACCESS_FINE_LOCATION",
+        "status": 3
+      },
+      {
+        "permission_name": "ACCESS_BACKGROUND_LOCATION",
+        "status": 3
+      }
+    ]
+  },
+  "messages": [
+    {
+      "local_message_id": "6f9b1640-d382-11f1-abe1-f5dddf97efa5",
+      "content_block": [
+        {
+          "block_type": 10000,
+          "content": {
+            "text_block": {
+              "text": "生成视频：小狗在玩球，16:9，5s",
+              "icon_url": "",
+              "icon_url_dark": "",
+              "summary": ""
+            },
+            "pc_event_block": ""
+          },
+          "block_id": "da01ab4b-a02a-4a30-97f6-060dbcb5474b",
+          "parent_id": "",
+          "meta_info": [],
+          "extra_info": {},
+          "append_fields": []
+        }
+      ],
+      "message_status": 0
+    }
+  ],
+  "option": {
+    "send_message_scene": "",
+    "create_time_ms": 1793269653508,
+    "collect_id": "",
+    "is_audio": false,
+    "answer_with_suggest": false,
+    "tts_switch": false,
+    "need_deep_think": 0,
+    "click_clear_context": false,
+    "from_suggest": false,
+    "is_regen": false,
+    "is_replace": false,
+    "is_from_click_option": false,
+    "is_from_click_softlink": false,
+    "disable_sse_cache": false,
+    "select_text_action": "",
+    "is_select_text": false,
+    "resend_for_regen": false,
+    "scene_type": 0,
+    "unique_key": "df1add93-c900-44d5-a15e-9290d3909164",
+    "start_seq": 0,
+    "need_create_conversation": false,
+    "regen_query_id": [],
+    "edit_query_id": [],
+    "regen_instruction": "",
+    "no_replace_for_regen": false,
+    "message_from": 0,
+    "shared_app_name": "",
+    "shared_app_id": "",
+    "sse_recv_event_options": {
+      "support_chunk_delta": true
+    },
+    "support_lazy_fetch_stream": true,
+    "is_ai_playground": false,
+    "is_old_user": false,
+    "general_task_param": {
+      "runtime_type": 0,
+      "agent_task_param": {},
+      "project_id": "",
+      "server_do_compare": true
+    },
+    "recovery_option": {
+      "is_recovery": false,
+      "req_create_time_sec": 1793269653,
+      "append_sse_event_scene": 0
+    },
+    "message_storage_type": 0,
+    "related_deleted_message_ids": {},
+    "connector_info_list": [],
+    "model_config": {
+      "model_item_key": "",
+      "model_extra_params": {}
+    },
+    "aggregate_params": {
+      "mention_skill_list": "[]",
+      "mention_plugin_list": "[]",
+      "mention_ext": "[{}]",
+      "conversation_mode": "",
+      "mode_id": "",
+      "model_item_key": "",
+      "agent_mode": "",
+      "reasoning_effort": "",
+      "provider_id": ""
+    }
+  },
+  "chat_ability": {
+    "ability_type": 17,
+    "ability_param": "{\"ratio\":\"16:9\",\"model\":\"ic_mini\",\"duration\":5,\"input_box_content\":{\"user_input_content\":\"\",\"reply_message_format\":\"生成视频：%s\"}}"
+  },
+  "user_context": [],
+  "ext": {
+    "answer_with_suggest": "0",
+    "general_task_param": "{\"runtime_type\":0,\"agent_task_param\":{},\"project_id\":\"\",\"server_do_compare\":true}",
+    "collection_id": "",
+    "is_finish": "1",
+    "commerce_credit_config_enable": "0"
+  },
+  "_meta": {
+    "kind": "video",
+    "reqPath": "/chat/completion?aid=495671&device_id=7702028437164983813&device_platform=web&doubao_device_platform=web&doubao_pc_version=3.43.0&fp=verify_mvtdndvl_nVqM9rzU_rCx4_4xlk_9nqK_uF3uFRIZVYVy&language=zh&pc",
+    "savedAt": 1793270574424
+  }
+}

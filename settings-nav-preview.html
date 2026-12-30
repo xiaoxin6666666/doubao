@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>系统设置页 · 导航效果预览</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; padding: 26px 30px 60px; background: #14171c; color: #dfe4ea;
+         font: 14px/1.65 -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif; }
+  .card { margin: 0 0 14px; padding: 16px 18px; border: 1px solid rgba(255,255,255,.08);
+          border-radius: 10px; background: rgba(255,255,255,.02); }
+  .card h2 { margin: 0 0 8px; font-size: 15px; font-weight: 600; }
+  .hint { color: #8b95a3; font-size: 12.5px; }
+  .topnote { margin: 0 0 18px; padding: 12px 16px; border-radius: 10px;
+             border: 1px solid rgba(255,200,80,.25); background: rgba(255,200,80,.07); color: #ffd98a; font-size: 13px; }
+
+  /* 设置页快速跳转导航（下面那段脚本自动生成）。只影响这个页面。 */
+  .setnav { margin: 0 0 18px; padding: 14px 16px; border: 1px solid rgba(255,255,255,.09); border-radius: 10px; background: rgba(255,255,255,.03); }
+  .setnav-title { font-size: 12px; letter-spacing: .08em; color: rgba(255,255,255,.42); margin-bottom: 10px; }
+  .setnav-group { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 7px 0; }
+  .setnav-gname { font-size: 12px; color: rgba(255,255,255,.5); flex: 0 0 82px; }
+  .setnav a { font-size: 13px; padding: 3px 10px; border-radius: 6px; background: rgba(255,255,255,.06); color: inherit; text-decoration: none; opacity: .85; }
+  .setnav a:hover { background: rgba(255,255,255,.15); opacity: 1; }
+  .setnav a.flash { background: rgba(120,180,255,.28); opacity: 1; }
+
+</style>
+</head>
+<body>
+<div class="topnote">
+  这是**预览**（不是真后台）：卡片结构、样式、脚本都是从 <code>pages/settings.php</code> 里原样提取的，
+  输入框省掉了，只留标题和占位高度。点上面的标签试试跳转效果。
+</div>
+  <div class="card">
+    <h2>发信邮箱（验证码就靠它发出去）</h2>
+    <div class="hint">（这里本来是这一栏的输入框，预览里省掉）</div>
+    <div style="height:90px"></div>
+  </div>
+  <div class="card">
+    <h2>业务设置</h2>
+    <div class="hint">（这里本来是这一栏的输入框，预览里省掉）</div>
+    <div style="height:90px"></div>
+  </div>
+  <div class="card">
+    <h2>客户端信息（打包时自动用上）</h2>
+    <div class="hint">（这里本来是这一栏的输入框，预览里省掉）</div>
+    <div style="height:90px"></div>
+  </div>
+  <div class="card">
+    <h2>设备绑定与自助解绑</h2>
+    <div class="hint">（这里本来是这一栏的输入框，预览里省掉）</div>
+    <div style="height:90px"></div>
+  </div>
+  <div class="card">
+    <h2>生成前校验（短时任务令牌）</h2>
+    <div class="hint">（这里本来是这一栏的输入框，预览里省掉）</div>
+    <div style="height:90px"></div>
+  </div>
+  <div class="card">
+    <h2>软件安装包（官网「下载」按钮 + 客户端自动更新）</h2>
+    <div class="hint">（这里本来是这一栏的输入框，预览里省掉）</div>
+    <div style="height:90px"></div>
+  </div>
+  <div class="card">
+    <h2>客户端代码包（混淆后的 js / html）</h2>
+    <div class="hint">（这里本来是这一栏的输入框，预览里省掉）</div>
+    <div style="height:90px"></div>
+  </div>
+  <div class="card">
+    <h2>地址分工（两条入口，防别人拿接口地址爆破后台）</h2>
+    <div class="hint">（这里本来是这一栏的输入框，预览里省掉）</div>
+    <div style="height:90px"></div>
+  </div>
+  <div class="card">
+    <h2>登录方式与人机验证</h2>
+    <div class="hint">（这里本来是这一栏的输入框，预览里省掉）</div>
+    <div style="height:90px"></div>
+  </div>
+  <div class="card">
+    <h2>收款（易支付）</h2>
+    <div class="hint">（这里本来是这一栏的输入框，预览里省掉）</div>
+    <div style="height:90px"></div>
+  </div>
+  <div class="card">
+    <h2>测试收款配置</h2>
+    <div class="hint">（这里本来是这一栏的输入框，预览里省掉）</div>
+    <div style="height:90px"></div>
+  </div>
+  <div class="card">
+    <h2>发测试邮件</h2>
+    <div class="hint">（这里本来是这一栏的输入框，预览里省掉）</div>
+    <div style="height:90px"></div>
+  </div>
+  <div class="card">
+    <h2>客户端接口地址</h2>
+    <div class="hint">（这里本来是这一栏的输入框，预览里省掉）</div>
+    <div style="height:90px"></div>
+  </div>
+  <div class="card">
+    <h2>接口签名密钥</h2>
+    <div class="hint">（这里本来是这一栏的输入框，预览里省掉）</div>
+    <div style="height:90px"></div>
+  </div>
+  <div class="card">
+    <h2>管理员账号</h2>
+    <div class="hint">（这里本来是这一栏的输入框，预览里省掉）</div>
+    <div style="height:90px"></div>
+  </div>
+<script>
+
+/* 系统设置页太长（十几张卡片平铺），这里自动生成一排「快速跳转」。
+   做法：扫描页面上所有 .card > h2 → 给它们编号 + 加锚点 → 按关键词归类 → 在顶部插导航。
+   ⚠️ 不动任何表单、不改任何字段名，纯粹是加导航。以后新增区块会自动出现在这里。 */
+(function () {
+  try {
+    var heads = document.querySelectorAll('.card > h2');
+    if (heads.length < 4) return;   // 区块太少就没必要
+
+    // 归类规则：区块标题里含这些关键词，就归到对应那组
+    var GROUPS = [
+      { name: '日常运营', keys: ['业务设置', '收款', '公告', '拉新', '分成', '提现'] },
+      { name: '发版分发', keys: ['安装包', '代码包'] },
+      { name: '客户端', keys: ['客户端信息', '设备绑定', '生成前校验', '客户端接口'] },
+      { name: '安全入口', keys: ['地址分工', '登录方式', '接口签名', '管理员账号'] },
+      { name: '发信配置', keys: ['发信邮箱', 'SMTP', '邮件'] },
+      // ⚠️ 这组放最后 + 匹配时从后往前 → 它的优先级最高。
+      //    否则「测试收款配置」会被「收款」抢走、「发测试邮件」会被「邮件」抢走（两种都实测踩到过）
+      { name: '排查工具', keys: ['测试', '自检', '日志', '排查'] }
+    ];
+
+    var secs = [];   // { h2, title, id, group }
+    for (var i = 0; i < heads.length; i++) {
+      var h2 = heads[i];
+      if (h2.getAttribute('data-setnav')) continue;   // 已经处理过
+      var title = (h2.textContent || '').replace(/\s+/g, ' ').trim();
+      if (!title) continue;
+      var id = 'setsec' + (i + 1);
+      h2.id = id;
+      h2.setAttribute('data-setnav', '1');
+      // ⚠️ 从后往前匹配：让「排查工具」（含"测试/自检"）优先命中，
+      //    否则「测试收款配置」会被「收款」抢走、「发测试邮件」会被「邮件」抢走。
+      var g = -1;
+      for (var k = GROUPS.length - 1; k >= 0; k--) {
+        for (var m = 0; m < GROUPS[k].keys.length; m++) {
+          if (title.indexOf(GROUPS[k].keys[m]) >= 0) { g = k; break; }
+        }
+        if (g >= 0) break;
+      }
+      if (g < 0) g = GROUPS.length;   // 一个都没匹配上 → 归「其他」
+      secs.push({ h2: h2, title: title, id: id, group: g });
+    }
+    if (!secs.length) return;
+
+    // 拼导航
+    var used = {};
+    var html = '<div class="setnav-title">快速跳转 —— 按「你什么时候会来改」分的组</div>';
+    var names = GROUPS.map(function (x) { return x.name; }).concat(['其他']);
+    for (var gi = 0; gi <= GROUPS.length; gi++) {
+      var list = secs.filter(function (s) { return s.group === gi; });
+      if (!list.length) continue;
+      html += '<div class="setnav-group"><span class="setnav-gname">' + names[gi] + '</span>';
+      for (var li = 0; li < list.length; li++) {
+        if (used[list[li].id]) continue;
+        used[list[li].id] = 1;
+        var short = list[li].title.split('（')[0].split('(')[0].trim();   // 去掉括号里的注解，短一点
+        html += '<a href="#' + list[li].id + '" data-target="' + list[li].id + '">' + short + '</a>';
+      }
+      html += '</div>';
+    }
+
+    var nav = document.createElement('div');
+    nav.className = 'setnav';
+    nav.innerHTML = html;
+
+    // 插到第一张卡片前面
+    var firstCard = document.querySelector('.card');
+    if (firstCard && firstCard.parentNode) firstCard.parentNode.insertBefore(nav, firstCard);
+    else document.body.insertBefore(nav, document.body.firstChild);
+
+    // 点击：平滑滚动 + 闪一下，方便一眼看到跳到了哪
+    nav.addEventListener('click', function (ev) {
+      var a = ev.target && ev.target.closest ? ev.target.closest('a[data-target]') : null;
+      if (!a) return;
+      ev.preventDefault();
+      var el = document.getElementById(a.getAttribute('data-target'));
+      if (!el) return;
+      try { el.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) { el.scrollIntoView(); }
+      a.classList.add('flash');
+      setTimeout(function () { a.classList.remove('flash'); }, 900);
+    });
+  } catch (e) {
+    // 导航生成失败绝不能让设置页用不了 —— 静默跳过
+    if (window.console && console.warn) console.warn('[设置页导航] 生成失败：', e);
+  }
+})();
+
+</script>
+</body>
+</html>

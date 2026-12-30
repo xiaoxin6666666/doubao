@@ -1,0 +1,219 @@
+
+
+
+
+
+
+
+
+
+.api-provider-params {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(148px, 1fr)); gap: 10px 12px;
+  padding: 12px; margin: 4px 0; max-height: 264px; overflow: auto;
+  border: 1px solid rgba(126, 155, 205, .16); border-radius: 12px; background: rgba(108, 140, 196, .07);
+}
+.api-provider-params[hidden] { display: none; }
+.api-provider-params label { display: flex; flex-direction: column; gap: 5px; min-width: 0; font-size: 11px; font-weight: 600; color: #93a4bd; letter-spacing: .02em; }
+.api-provider-params input,
+.api-provider-params select,
+.api-provider-params textarea {
+  box-sizing: border-box; width: 100%; min-width: 0; padding: 8px 10px;
+  border: 1px solid #38424f; border-radius: 9px; background: #151b22;
+  color: #e6ebf0; font: inherit; font-size: 12px;
+}
+.api-provider-params input:focus, .api-provider-params select:focus, .api-provider-params textarea:focus {
+  outline: none; border-color: #3d6cf3; box-shadow: 0 0 0 3px rgba(61, 108, 243, .16);
+}
+.api-provider-params p { grid-column: 1 / -1; margin: 0; font-size: 11px; line-height: 1.65; color: #9aa5b1; }
+
+
+.api-line-pick {
+  display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+  margin: 6px 0 2px; padding: 9px 11px;
+  border: 1px solid rgba(126, 155, 205, .18); border-radius: 11px; background: rgba(108, 140, 196, .08);
+}
+.api-line-pick[hidden] { display: none !important; }
+.api-line-pick .alp-label { flex: none; font-size: 11px; font-weight: 700; letter-spacing: .04em; color: #93a4bd; }
+.api-line-pick select,
+.api-line-pick input {
+  flex: 1 1 200px; min-width: 0; box-sizing: border-box; padding: 7px 10px;
+  border: 1px solid #38424f; border-radius: 9px; background: #151b22; color: #e6ebf0;
+  font: inherit; font-size: 12px;
+}
+.api-line-pick select:focus, .api-line-pick input:focus { outline: none; border-color: #3d6cf3; }
+.api-line-pick .alp-note {
+  flex: 1 1 100%;   
+  min-width: 0; margin-top: -1px; font-size: 11px; line-height: 1.55; color: #8fb0e8;
+}
+
+
+.sc-pop.api-pop { width: 820px; padding-bottom: 0; }
+.api-pop .sb-body { display: grid; gap: 12px; padding: 2px 2px 12px; overflow-y: auto; min-height: 0; }
+.api-pop .sc-head { padding-bottom: 10px; border-bottom: 1px solid #262e38; }
+.api-pop .sc-head #apiTitle { flex: 0 1 auto; }
+.api-pop .sc-head #apiGetKey { flex: none; padding: 6px 12px; font-size: 12px; background: #293341; border: 1px solid #455263; }
+.api-pop .sc-head .sc-close { margin-left: auto; flex: none; }
+
+.api-card { display: grid; gap: 10px; padding: 14px 15px 15px; border: 1px solid transparent; border-radius: 14px; background: #161c24; }
+.api-card[hidden] { display: none; }
+.api-card-head { display: flex; align-items: baseline; gap: 8px; }
+.api-card-title { display: flex; align-items: center; gap: 7px; font-size: 12px; font-weight: 700; letter-spacing: .02em; color: #cfd9e6; }
+.api-card-title::before { content: ''; display: block; width: 6px; height: 6px; border-radius: 50%; background: #3d6cf3; }
+.api-card-note { margin-left: auto; font-size: 11px; color: #7f8896; }
+.api-card-hint { margin: 0; font-size: 11px; line-height: 1.75; color: #8396b0; }
+.api-card-hint b { font-weight: 600; color: #cbd7e6; }
+.api-pop .api-card label { font-size: 11px; font-weight: 600; color: #93a4bd; }
+.api-pop .api-card input,
+.api-pop .api-card select {
+  box-sizing: border-box; width: 100%; min-width: 0; padding: 10px 12px;
+  border: 1px solid #38424f; border-radius: 10px; background: #12181f; color: #e6ebf0;
+  font: inherit; font-size: 12.5px;
+}
+.api-pop .api-card input:focus, .api-pop .api-card select:focus {
+  outline: none; border-color: #3d6cf3; box-shadow: 0 0 0 3px rgba(61, 108, 243, .18);
+}
+.api-line-row { display: flex; gap: 8px; align-items: center; }
+.api-line-row select { flex: 1.5 1 0; }
+.api-line-row input { flex: 1 1 0; }
+.api-line-or { flex: none; color: #6b7686; font-size: 11px; }
+
+
+.api-inline-actions { display: flex; align-items: center; gap: 10px; margin-top: 2px; }
+
+
+.api-pop #apiSaveBase { flex: none; padding: 9px 22px; border: 1px solid #3d6cf3; border-radius: 10px; background: #3d6cf3; color: #fff; font: 600 12.5px inherit; cursor: pointer; }
+.api-pop #apiSaveBase:hover:not(:disabled) { background: #4c78f5; }
+.api-inline-note { flex: 1; min-width: 0; font-size: 11px; line-height: 1.5; color: #8396b0; }
+
+.api-pop .sb-options { gap: 10px; }
+.api-pop .sb-options input { flex: 1; width: auto; }
+.api-pop .sb-options button { flex: none; }
+.api-pop #apiFetch, .api-pop #apiSave { background: #3d6cf3; border-color: #3d6cf3; color: white; }
+.api-pop #apiFetch:hover:not(:disabled), .api-pop #apiSave:hover:not(:disabled) { background: #4c78f5; }
+.api-pop #apiRemove:hover:not(:disabled) { background: #33405a; }
+
+.api-kind-tabs { display: flex; gap: 6px; flex-wrap: wrap; padding: 0; }
+.api-pop .api-kind-tabs button {
+  flex: 1 1 auto; min-width: 104px; padding: 9px 13px; font-size: 12.5px;
+  border-radius: 10px; border: 1px solid #38424f; background: #202836; color: #a7b4c6;
+}
+.api-pop .api-kind-tabs button:hover:not([aria-selected=true]) { background: #26303f; color: #dfe5ee; }
+.api-pop .api-kind-tabs button[aria-selected=true] { background: #3d6cf3; border-color: #3d6cf3; color: white; }
+.api-kind-tabs span { display: inline-block; margin-left: 6px; padding: 1px 7px; border-radius: 10px; background: rgba(140, 170, 220, .18); font-size: 11px; }
+
+#apiStatus { margin: 0; padding: 9px 11px; border-radius: 10px; background: rgba(61, 108, 243, .10); color: #9fc0ff; font-size: 12px; line-height: 1.6; }
+#apiStatus:empty { display: none; }
+
+#apiModelList { max-height: 320px; overflow: auto; padding: 2px 4px 4px 2px; }
+
+.api-model-row { position: relative; display: flex; gap: 10px; align-items: center; padding: 9px 10px 9px 12px; border-radius: 11px; }
+.api-model-row:hover { background: rgba(108, 140, 196, .10); }
+.api-model-row[data-checked=true] { background: rgba(61, 108, 243, .10); }
+.api-model-row[data-checked=true]::before { content: ''; position: absolute; left: 2px; top: 9px; bottom: 9px; width: 3px; border-radius: 2px; background: #3d6cf3; }
+
+
+.api-pop .api-card .api-model-row label { display: flex; align-items: center; gap: 10px; flex: 1 1 0; min-width: 0; cursor: pointer; }
+.api-model-text { display: flex; flex-direction: column; gap: 2px; flex: 1 1 0; min-width: 0; }
+.api-model-name { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 13px; font-weight: 600; }
+.api-model-sub { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 11px; line-height: 1.4; color: #8396b0; }
+.api-pop .api-card .api-model-row input[type=checkbox] { flex: none; width: 16px; height: 16px; accent-color: #3d6cf3; }
+.api-pop .api-card .api-model-row select { width: 92px; flex: none; padding: 6px 8px; border: 1px solid #38424f; border-radius: 9px; background: #12181f; color: #e6ebf0; font: inherit; font-size: 12px; }
+.api-model-row .api-model-icon { display: inline-flex; align-items: center; justify-content: center; flex: none; width: 32px; height: 32px; overflow: hidden; border-radius: 9px; background: #edf2fa; color: #3764ad; font-size: 15px; font-weight: 600; }
+.api-model-icon img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.api-connected-kind { flex: none; padding: 3px 9px; border-radius: 999px; background: rgba(140, 170, 220, .14); color: #a7b4c6; font-size: 11px; }
+.api-model-empty { padding: 30px 12px; text-align: center; color: #8396b0; font-size: 12.5px; line-height: 1.8; }
+.api-pop .api-model-empty button { display: block; margin: 12px auto 0; }
+
+.api-pop .sb-foot { border-top: 1px solid #2b323d; }
+#apiCount { font-size: 12px; color: #a5b2c4; }
+
+#taskApiHint { font-size: 11px; color: #7999d6; }
+[data-api-control][hidden] { display: none !important; }
+.api-text-result { margin-top: 12px; padding: 12px; max-height: 280px; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; font-size: 12px; line-height: 1.7; user-select: text; background: rgba(80, 110, 170, .12); border-radius: 8px; }
+
+
+html[data-theme=light] .api-provider-params { background: #f4f7fc; border-color: #dbe3ef; }
+html[data-theme=light] .api-provider-params label { color: #5b6b82; }
+html[data-theme=light] .api-provider-params input,
+html[data-theme=light] .api-provider-params select,
+html[data-theme=light] .api-provider-params textarea { background: #fff; border-color: #cfd7e3; color: #17202d; }
+html[data-theme=light] .api-line-pick { background: #f4f7fc; border-color: #dbe3ef; }
+html[data-theme=light] .api-line-pick .alp-label { color: #5b6b82; }
+html[data-theme=light] .api-line-pick select, html[data-theme=light] .api-line-pick input { background: #fff; border-color: #cfd7e3; color: #17202d; }
+html[data-theme=light] .api-line-pick .alp-note { color: #315fca; }
+html[data-theme=light] .api-pop .sc-head { border-bottom-color: #eaeef4; }
+html[data-theme=light] .api-card { background: #f7f9fc; border-color: transparent; box-shadow: none; }
+
+
+
+html[data-theme=light] .api-pop #apiSaveBase { border-color: #3d6cf3 !important; background: #3d6cf3 !important; color: #fff !important; }
+html[data-theme=light] .api-inline-note { color: #627189; }
+html[data-theme=light] .api-line-or { color: #8a93a0; }
+html[data-theme=light] .api-card-title { color: #2b3746; }
+html[data-theme=light] .api-card-hint { color: #627189; }
+html[data-theme=light] .api-pop .api-card label { color: #5b6b82; }
+html[data-theme=light] .api-pop .api-card input, html[data-theme=light] .api-pop .api-card select { background: #fff; border-color: #cfd7e3; color: #17202d; }
+html[data-theme=light] .api-pop .api-kind-tabs button { background: #f0f3f8; color: #45566f; border-color: #d3dbe7; }
+html[data-theme=light] .api-pop .api-kind-tabs button[aria-selected=true] { background: #3d6cf3; border-color: #3d6cf3; color: white; }
+html[data-theme=light] #apiStatus { background: #eef3ff; color: #315fca; }
+html[data-theme=light] .api-model-row:hover { background: #eef3fb; }
+html[data-theme=light] .api-model-row[data-checked=true] { background: #e8efff; }
+html[data-theme=light] .api-model-sub { color: #627189; }
+html[data-theme=light] .api-pop .api-card .api-model-row select { background: #fff; border-color: #cfd7e3; color: #17202d; }
+html[data-theme=light] .api-connected-kind { background: #eef2f8; color: #5b6b82; }
+html[data-theme=light] .api-pop .sb-foot { border-top-color: #e5e9ef; }
+html[data-theme=light] #apiCount { color: #627189; }
+
+
+/* ═══ API_LAYOUT_FULLWIDTH（2026-11-18）：
+   节点面板的 .pop-params 是 display:flex; flex-wrap:wrap; gap:6px，
+   参数区和线路区作为普通 flex item 只拿到 199px 宽 —— 里面 grid 被压成一列，
+   看起来就是「排版很挤、一列竖着排」。让它们独占整行即可。 */
+.pop-params > .api-provider-params,
+.pop-params > .api-line-pick {
+  flex: 1 1 100%;
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+
+/* ═══ ATTACH_PREVIEW_CSS（2026-11-19，我自己漏了）：
+   refreshAttachments 会往节点面板里插 .api-attach-preview（每个附件一张缩略图 + 用途下拉），
+   但原 CSS 里根本没有这两个类 —— <img> 按原始像素撑开，整块面板被一张参考图撑成巨框。
+   这里补成固定 84px 缩略图。 */
+.api-attach-preview {
+  display: flex; flex-wrap: wrap; gap: 8px;
+  margin: 6px 0; padding: 8px;
+  border: 1px solid rgba(126, 155, 205, .16); border-radius: 10px;
+  background: rgba(108, 140, 196, .06);
+}
+.api-attach-preview[hidden] { display: none; }
+
+.api-attach-item {
+  display: flex; flex-direction: column; gap: 4px;
+  width: 84px; flex: none; min-width: 0;
+  font-size: 11px; color: #93a4bd;
+}
+
+.api-attach-item img {
+  display: block;
+  width: 84px; height: 84px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid #38424f;
+  background: #151b22;
+}
+
+.api-attach-item select {
+  box-sizing: border-box;
+  width: 100%; padding: 4px 5px;
+  border: 1px solid #38424f; border-radius: 6px;
+  background: #151b22; color: #e6ebf0;
+  font: inherit; font-size: 11px;
+}
+.api-attach-item select:focus { outline: none; border-color: #3d6cf3; }
+
+html[data-theme=light] .api-attach-preview { background: #f4f7fc; border-color: #dbe3ef; }
+html[data-theme=light] .api-attach-item img { border-color: #cfd7e3; background: #fff; }
+html[data-theme=light] .api-attach-item select { background: #fff; border-color: #cfd7e3; color: #17202d; }
